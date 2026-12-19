@@ -35,7 +35,7 @@ CodeGuard now uses the same bounded analysis engine for the web workspace, CLI a
 Python 3.10+ is recommended. CI uses Python 3.12.
 
 ```bash
-git clone https://github.com/Tahdaikhhui/CodeGuard.git
+git clone https://github.com/mongwoi-labs/CodeGuard.git
 cd CodeGuard
 python -m venv .venv
 ```
